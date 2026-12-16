@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-173734-62CC-JointAdditiveBoundsForPrimeFactorCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "12bb807678c4cf66bbb8668412b902c50b12905dcb4f9095859dff1285d74abe",
+      "source": {
+        "revision": "0938b08b02799122e489d71b966fa76146af16f6",
+        "path": "README.md",
+        "sha256": "4ad11d8b10be1405162be264c192ee749cc10372be75fdbce688259efca62ac7",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Some unconventional problems in number theory, printed p. 72 (PDF p. 2), equation (4).",
+        "prior_credit": "Paul Erdős posed the joint additive question and predicted its falsity. DottedCalculator supplied the primorial argument. The Erdős 679 Formalization Contributors prove eventual violation of the first bound for every constant and cutoff, which refutes the positive joint proposition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Do there exist a real constant $C$ and a cutoff $K$ such that infinitely many positive integers $n$ have the following property? For every integer $k$ with $K<k<n$, both strict bounds hold with the same constant $C$.\n$$\n\\nu(n-k)<\\frac{\\log k}{\\log\\log k}+C,\n\\qquad\n\\Omega(n-k)<\\frac{\\log k}{\\log 2}+C.\n$$\nErdős expected that for every fixed $C$ and cutoff $K$, the simultaneous bounds would fail for all sufficiently large $n$.",
+          "title": "Erdős Problem 679 on joint additive bounds for prime factor counts",
+          "value": "The positive existential claim fixes a common constant and common witnesses. A counterexample to the distinct-factor bound at every sufficiently large endpoint suffices to settle it."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $C$ 和截断值 $K$，使得有无穷多个正整数 $n$ 满足以下条件？对每个满足 $K<k<n$ 的整数 $k$，两条严格上界同时成立，且使用同一个常数 $C$。\n$$\n\\nu(n-k)<\\frac{\\log k}{\\log\\log k}+C,\n\\qquad\n\\Omega(n-k)<\\frac{\\log k}{\\log 2}+C.\n$$\nErdős 预期，对于任意固定的 $C$ 和截断值 $K$，充分大的 $n$ 都无法同时满足这两条界。",
+          "title": "Erdős 第 679 题的两种素因子计数联合加性界问题",
+          "value": "正向存在命题固定共同的常数和共同的见证。只要充分大的每个端点都有一个移位违反不同素因子数的上界，就能否证该命题。"
+        }
+      }
+    }
+  }
 }
